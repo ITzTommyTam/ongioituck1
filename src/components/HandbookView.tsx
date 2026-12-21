@@ -18,8 +18,7 @@ const CATEGORIES: Array<PhraseEntry['category'] | 'all'> = [
   'Từ nối & Cụm cố định',
 ];
 
-const ORIGINAL_SHEET_PATH =
-  '/assets/aistudio/2aOboRL3piZCb6Z3LpYeuUY269DlPI4SROxMfyzI_80b1a401.jpg';
+const ORIGINAL_SHEET_PATH = `${import.meta.env.BASE_URL}assets/aistudio/2aOboRL3piZCb6Z3LpYeuUY269DlPI4SROxMfyzI_80b1a401.jpg`;
 
 export const HandbookView: React.FC<HandbookViewProps> = ({ onPracticeUnit }) => {
   const [subTab, setSubTab] = useState<HandbookMode>('phrases');

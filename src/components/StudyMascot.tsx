@@ -1,5 +1,9 @@
 import React, { useState } from 'react';
 import { BookOpen } from 'lucide-react';
+import studyHeroImg from '../assets/images/chibi_study_hero_1797853237563.jpg';
+import correctCheerImg from '../assets/images/chibi_correct_cheer_1797853237748.jpg';
+import thinkingHintImg from '../assets/images/chibi_thinking_hint_1797853238621.jpg';
+import examFocusImg from '../assets/images/chibi_exam_focus_1797853247454.jpg';
 
 export type MascotVariant = 'study' | 'correct' | 'hint' | 'exam';
 
@@ -8,25 +12,25 @@ const MASCOT_ASSETS: Record<
   { src: string; alt: string; bgClass: string; borderClass: string }
 > = {
   study: {
-    src: '/src/assets/images/chibi_study_hero_1797853237563.jpg',
+    src: studyHeroImg,
     alt: 'Minh họa học sinh ngồi bàn học tiếng Anh',
     bgClass: 'bg-white',
     borderClass: 'border-indigo-100',
   },
   correct: {
-    src: '/src/assets/images/chibi_correct_cheer_1797853237748.jpg',
+    src: correctCheerImg,
     alt: 'Minh họa học sinh vui mừng khi trả lời đúng',
     bgClass: 'bg-[#EFFDF5]',
     borderClass: 'border-emerald-200',
   },
   hint: {
-    src: '/src/assets/images/chibi_thinking_hint_1797853238621.jpg',
+    src: thinkingHintImg,
     alt: 'Minh họa học sinh cầm bút nhớ xem lại ngữ pháp',
     bgClass: 'bg-[#F8E2DB]',
     borderClass: 'border-rose-200',
   },
   exam: {
-    src: '/src/assets/images/chibi_exam_focus_1797853247454.jpg',
+    src: examFocusImg,
     alt: 'Minh họa học sinh tập trung làm bài thi bấm giờ',
     bgClass: 'bg-white',
     borderClass: 'border-indigo-100',
